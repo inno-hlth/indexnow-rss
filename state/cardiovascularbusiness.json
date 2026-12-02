@@ -30,10 +30,6 @@
       "date": "2026-12-01T21:03:15+00:00",
       "submitted_at": "2026-12-02T00:13:11.137498+00:00"
     },
-    "https://cardiovascularbusiness.com/topics/cardiac-imaging/ai-tech-detects-high-risk-coronary-inflammation-many-asymptomatic-patients": {
-      "date": "2026-10-23T16:31:44+00:00",
-      "submitted_at": "2026-10-23T21:33:43.670562+00:00"
-    },
     "https://cardiovascularbusiness.com/topics/cardiac-imaging/ccta-shows-evidence-soft-coronary-plaque-regression-after-lipid-lowering-therapy": {
       "date": "2026-11-19T15:30:31+00:00",
       "submitted_at": "2026-11-20T00:22:35.739475+00:00"
@@ -61,6 +57,10 @@
     "https://cardiovascularbusiness.com/topics/cardiac-imaging/new-biotronik-software-improves-mri-planning-patients-implanted-devices": {
       "date": "2026-11-20T19:39:59+00:00",
       "submitted_at": "2026-11-20T22:44:42.357982+00:00"
+    },
+    "https://cardiovascularbusiness.com/topics/cardiac-imaging/nuclear-cardiology/asnc-shares-first-major-update-pet-radiotracer-recommendations-10-years": {
+      "date": "2026-12-02T20:07:32+00:00",
+      "submitted_at": "2026-12-02T21:39:31.807644+00:00"
     },
     "https://cardiovascularbusiness.com/topics/clinical/acute-coronary-syndromes/acc-president-points-continued-importance-studying-coronary-inflammation": {
       "date": "2026-11-17T16:00:00+00:00",
@@ -145,6 +145,10 @@
     "https://cardiovascularbusiness.com/topics/clinical/heart-rhythm/medtronic-recalls-heart-tech-pacemaker-software": {
       "date": "2026-10-28T20:27:55+00:00",
       "submitted_at": "2026-10-28T22:45:05.650054+00:00"
+    },
+    "https://cardiovascularbusiness.com/topics/clinical/hypertension/yes-new-data-confirm-blood-pressure-reduction-still-beneficial-lower-risk-patients": {
+      "date": "2026-12-02T17:18:08+00:00",
+      "submitted_at": "2026-12-02T21:39:31.807644+00:00"
     },
     "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/abbott-now-enrolling-patients-new-research-cephea-mitral-valve-replacement-device": {
       "date": "2026-10-30T17:56:32+00:00",
@@ -285,10 +289,6 @@
     "https://cardiovascularbusiness.com/topics/clinical/structural-heart-disease/tavr/new-stroke-prevention-device-tavr-falls-short-raising-questions-about-value-embolic-protection": {
       "date": "2026-11-04T18:06:06+00:00",
       "submitted_at": "2026-11-05T02:28:52.452075+00:00"
-    },
-    "https://cardiovascularbusiness.com/topics/clinical/structural-heart-disease/tavr/scais-position-tavr-changes-evolved-after-member-survey": {
-      "date": "2026-10-23T14:20:52+00:00",
-      "submitted_at": "2026-10-23T21:33:43.670562+00:00"
     },
     "https://cardiovascularbusiness.com/topics/clinical/structural-heart-disease/tavr/self-expanding-tavr-valves-medtronic-abbott-consistently-linked-positive-outcomes": {
       "date": "2026-11-20T16:01:47+00:00",
