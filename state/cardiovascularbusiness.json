@@ -82,6 +82,10 @@
       "date": "2026-10-30T17:18:04+00:00",
       "submitted_at": "2026-10-30T22:11:50.092997+00:00"
     },
+    "https://cardiovascularbusiness.com/topics/clinical/heart-failure/liver-ct-imaging-may-detect-early-signs-heart-failure": {
+      "date": "2026-12-07T18:40:31+00:00",
+      "submitted_at": "2026-12-08T05:17:59.043325+00:00"
+    },
     "https://cardiovascularbusiness.com/topics/clinical/heart-failure/new-heart-failure-data-suggest-some-healthcare-disparities-are-getting-worse-time-goes": {
       "date": "2026-11-02T14:00:00+00:00",
       "submitted_at": "2026-11-03T01:17:12.653409+00:00"
@@ -93,10 +97,6 @@
     "https://cardiovascularbusiness.com/topics/clinical/heart-failure/why-right-heart-failure-should-be-seen-distinct-cardiac-condition": {
       "date": "2026-10-28T18:43:15+00:00",
       "submitted_at": "2026-10-28T22:45:05.650054+00:00"
-    },
-    "https://cardiovascularbusiness.com/topics/clinical/heart-health/cannabis-legalization-linked-more-hospitalizations-heart-attacks-other-cardiovascular-issues": {
-      "date": "2026-10-27T20:48:37+00:00",
-      "submitted_at": "2026-10-28T05:49:27.647203+00:00"
     },
     "https://cardiovascularbusiness.com/topics/clinical/heart-health/cannabis-use-may-increase-risk-cvd-stroke": {
       "date": "2026-11-03T14:00:00+00:00",
@@ -170,10 +170,6 @@
       "date": "2026-11-04T22:08:30+00:00",
       "submitted_at": "2026-11-05T02:28:52.452075+00:00"
     },
-    "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/fda-approves-abbott-device-pvl-heart-valve-surgery": {
-      "date": "2026-10-28T16:03:14+00:00",
-      "submitted_at": "2026-10-28T18:20:16.908038+00:00"
-    },
     "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/fda-approves-boston-scientifics-coronary-ivl-catheter": {
       "date": "2026-12-03T16:14:42+00:00",
       "submitted_at": "2026-12-03T21:11:07.461452+00:00"
@@ -194,13 +190,13 @@
       "date": "2026-10-30T19:17:12+00:00",
       "submitted_at": "2026-10-30T22:11:50.092997+00:00"
     },
-    "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/first-us-patients-enrolled-new-pulmonary-artery-denervation-trial": {
-      "date": "2026-10-27T19:32:01+00:00",
-      "submitted_at": "2026-10-28T05:49:27.647203+00:00"
-    },
     "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/ge-healthcare-investment-ai-powered-tee-robotics-part-growing-automation-trend": {
       "date": "2026-11-06T16:37:26+00:00",
       "submitted_at": "2026-11-07T02:47:08.766463+00:00"
+    },
+    "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/medtech-company-raises-167m-get-new-heart-valve-tech-closer-fda-approval": {
+      "date": "2026-12-07T17:27:24+00:00",
+      "submitted_at": "2026-12-08T05:17:59.043325+00:00"
     },
     "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/medtronic-acquiring-contego-medical-380m-expand-its-vascular-portfolio": {
       "date": "2026-11-16T15:52:32+00:00",
@@ -362,6 +358,10 @@
       "date": "2026-10-29T15:00:00+00:00",
       "submitted_at": "2026-10-30T00:04:11.935568+00:00"
     },
+    "https://cardiovascularbusiness.com/topics/healthcare-management/healthcare-staffing/match-day-results-show-meaningful-progress-field-interventional-cardiology": {
+      "date": "2026-12-07T19:54:50+00:00",
+      "submitted_at": "2026-12-08T05:17:59.043325+00:00"
+    },
     "https://cardiovascularbusiness.com/topics/healthcare-management/leadership/new-hampshire-cardiologist-killed-fatal-car-crash": {
       "date": "2026-11-16T22:09:57+00:00",
       "submitted_at": "2026-11-17T02:45:17.065172+00:00"
@@ -386,6 +386,10 @@
       "date": "2026-11-03T16:42:52+00:00",
       "submitted_at": "2026-11-03T21:53:36.615703+00:00"
     },
+    "https://cardiovascularbusiness.com/topics/management/policy-regulations/cardiology-recalls/fda-announces-another-class-i-recall-troubled-heart-devices": {
+      "date": "2026-12-07T21:59:13+00:00",
+      "submitted_at": "2026-12-08T05:17:59.043325+00:00"
+    },
     "https://cardiovascularbusiness.com/topics/management/policy-regulations/cardiology-recalls/fda-shares-vascular-guidewire-warning-due-safety-risk": {
       "date": "2026-11-20T21:11:45+00:00",
       "submitted_at": "2026-11-20T22:44:42.357982+00:00"
@@ -409,10 +413,6 @@
     "https://cardiovascularbusiness.com/topics/professional-associations/healthcare-associations/american-hospital-association-aha/ai-lpa-aha-president-cardiologys-hottest-topics": {
       "date": "2026-11-18T20:46:34+00:00",
       "submitted_at": "2026-11-19T01:02:18.958247+00:00"
-    },
-    "https://cardiovascularbusiness.com/topics/womens-heart-health/new-way-think-about-heart-health-women": {
-      "date": "2026-10-27T17:23:16+00:00",
-      "submitted_at": "2026-10-28T05:49:27.647203+00:00"
     }
   }
 }
