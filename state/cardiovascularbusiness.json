@@ -94,10 +94,6 @@
       "date": "2026-11-10T20:22:18+00:00",
       "submitted_at": "2026-11-11T01:28:41.258401+00:00"
     },
-    "https://cardiovascularbusiness.com/topics/clinical/heart-failure/why-right-heart-failure-should-be-seen-distinct-cardiac-condition": {
-      "date": "2026-10-28T18:43:15+00:00",
-      "submitted_at": "2026-10-28T22:45:05.650054+00:00"
-    },
     "https://cardiovascularbusiness.com/topics/clinical/heart-health/cannabis-use-may-increase-risk-cvd-stroke": {
       "date": "2026-11-03T14:00:00+00:00",
       "submitted_at": "2026-11-03T16:24:58.501801+00:00"
@@ -142,9 +138,9 @@
       "date": "2026-11-30T17:41:03+00:00",
       "submitted_at": "2026-12-01T05:29:46.175887+00:00"
     },
-    "https://cardiovascularbusiness.com/topics/clinical/heart-rhythm/medtronic-recalls-heart-tech-pacemaker-software": {
-      "date": "2026-10-28T20:27:55+00:00",
-      "submitted_at": "2026-10-28T22:45:05.650054+00:00"
+    "https://cardiovascularbusiness.com/topics/clinical/heart-rhythm/why-many-sudden-cardiac-arrest-patients-do-not-seek-help": {
+      "date": "2026-12-08T17:29:31+00:00",
+      "submitted_at": "2026-12-09T02:27:03.801231+00:00"
     },
     "https://cardiovascularbusiness.com/topics/clinical/hypertension/yes-new-data-confirm-blood-pressure-reduction-still-beneficial-lower-risk-patients": {
       "date": "2026-12-02T17:18:08+00:00",
@@ -181,6 +177,10 @@
     "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/fda-clears-first-renal-denervation-catheter-its-kind-uncontrolled-hypertension": {
       "date": "2026-12-01T15:20:57+00:00",
       "submitted_at": "2026-12-02T00:13:11.137498+00:00"
+    },
+    "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/fda-clears-getinges-new-intra-aortic-balloon-pump": {
+      "date": "2026-12-08T21:02:38+00:00",
+      "submitted_at": "2026-12-09T02:27:03.801231+00:00"
     },
     "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/fda-confirms-class-i-recall-certain-impella-heart-pump-controllers": {
       "date": "2026-10-29T20:39:51+00:00",
@@ -274,6 +274,10 @@
       "date": "2026-11-19T18:05:57+00:00",
       "submitted_at": "2026-11-20T00:22:35.739475+00:00"
     },
+    "https://cardiovascularbusiness.com/topics/clinical/structural-heart-disease/tavr/abbott-receives-new-approval-self-expanding-tavr-tech": {
+      "date": "2026-12-08T22:09:01+00:00",
+      "submitted_at": "2026-12-09T02:27:03.801231+00:00"
+    },
     "https://cardiovascularbusiness.com/topics/clinical/structural-heart-disease/tavr/cardiologist-explains-why-tavr-may-be-beneficial-select-patients-moderate-aortic-stenosis": {
       "date": "2026-11-11T18:20:07+00:00",
       "submitted_at": "2026-11-11T22:44:08.655291+00:00"
@@ -297,10 +301,6 @@
     "https://cardiovascularbusiness.com/topics/clinical/structural-heart-disease/tavr/self-expanding-tavr-valves-medtronic-abbott-consistently-linked-positive-outcomes": {
       "date": "2026-11-20T16:01:47+00:00",
       "submitted_at": "2026-11-20T22:44:42.357982+00:00"
-    },
-    "https://cardiovascularbusiness.com/topics/clinical/structural-heart-disease/tavr/strokes-after-tavr-remain-problem-key-insights-new-registry-data": {
-      "date": "2026-10-29T19:01:22+00:00",
-      "submitted_at": "2026-10-30T00:04:11.935568+00:00"
     },
     "https://cardiovascularbusiness.com/topics/clinical/structural-heart-disease/tavr/tavr-just-safe-when-performed-early-career-operators": {
       "date": "2026-11-13T22:37:44+00:00",
@@ -354,10 +354,6 @@
       "date": "2026-11-24T20:39:45+00:00",
       "submitted_at": "2026-11-25T06:54:47.100103+00:00"
     },
-    "https://cardiovascularbusiness.com/topics/healthcare-management/healthcare-policy/report-says-new-cms-payment-model-heart-failure-remarkably-bad-and-could-harm-patients": {
-      "date": "2026-10-29T15:00:00+00:00",
-      "submitted_at": "2026-10-30T00:04:11.935568+00:00"
-    },
     "https://cardiovascularbusiness.com/topics/healthcare-management/healthcare-staffing/match-day-results-show-meaningful-progress-field-interventional-cardiology": {
       "date": "2026-12-07T19:54:50+00:00",
       "submitted_at": "2026-12-08T05:17:59.043325+00:00"
@@ -397,6 +393,10 @@
     "https://cardiovascularbusiness.com/topics/management/policy-regulations/cardiology-recalls/more-80000-insulin-pumps-recalled-due-safety-risk-patients-should-follow-latest-instructions": {
       "date": "2026-11-12T21:53:57+00:00",
       "submitted_at": "2026-11-13T00:21:09.101748+00:00"
+    },
+    "https://cardiovascularbusiness.com/topics/management/policy-regulations/cardiology-recalls/new-recall-announced-vascular-devices-used-cardiologists-and-surgeons": {
+      "date": "2026-12-08T16:45:23+00:00",
+      "submitted_at": "2026-12-09T02:27:03.801231+00:00"
     },
     "https://cardiovascularbusiness.com/topics/management/policy-regulations/cardiology-recalls/workout-supplement-recalled-after-fda-finds-substance-linked-high-blood-pressure-various-heart-risks": {
       "date": "2026-11-30T14:56:43+00:00",
