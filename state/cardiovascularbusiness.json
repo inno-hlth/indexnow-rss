@@ -78,10 +78,6 @@
       "date": "2026-12-03T17:53:07+00:00",
       "submitted_at": "2026-12-03T21:11:07.461452+00:00"
     },
-    "https://cardiovascularbusiness.com/topics/clinical/heart-failure/fda-approved-heart-medication-may-be-wonder-drug-protects-against-diabetes-blood-clots-and-more": {
-      "date": "2026-10-30T17:18:04+00:00",
-      "submitted_at": "2026-10-30T22:11:50.092997+00:00"
-    },
     "https://cardiovascularbusiness.com/topics/clinical/heart-failure/liver-ct-imaging-may-detect-early-signs-heart-failure": {
       "date": "2026-12-07T18:40:31+00:00",
       "submitted_at": "2026-12-08T05:17:59.043325+00:00"
@@ -97,6 +93,10 @@
     "https://cardiovascularbusiness.com/topics/clinical/heart-health/cannabis-use-may-increase-risk-cvd-stroke": {
       "date": "2026-11-03T14:00:00+00:00",
       "submitted_at": "2026-11-03T16:24:58.501801+00:00"
+    },
+    "https://cardiovascularbusiness.com/topics/clinical/heart-health/contaminants-food-packaging-may-increase-risk-cardiovascular-disease-hypertension": {
+      "date": "2026-12-09T20:22:10+00:00",
+      "submitted_at": "2026-12-10T05:50:45.195082+00:00"
     },
     "https://cardiovascularbusiness.com/topics/clinical/heart-health/energy-drinks-and-stimulant-supplements-linked-several-serious-heart-risks": {
       "date": "2026-11-03T14:00:00+00:00",
@@ -146,10 +146,6 @@
       "date": "2026-12-02T17:18:08+00:00",
       "submitted_at": "2026-12-02T21:39:31.807644+00:00"
     },
-    "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/abbott-now-enrolling-patients-new-research-cephea-mitral-valve-replacement-device": {
-      "date": "2026-10-30T17:56:32+00:00",
-      "submitted_at": "2026-10-30T22:11:50.092997+00:00"
-    },
     "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/boston-scientific-inks-455m-deal-global-investment-firm-work-next-gen-heart-pump": {
       "date": "2026-11-09T20:30:46+00:00",
       "submitted_at": "2026-11-10T00:27:05.214107+00:00"
@@ -182,10 +178,6 @@
       "date": "2026-12-08T21:02:38+00:00",
       "submitted_at": "2026-12-09T02:27:03.801231+00:00"
     },
-    "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/fda-confirms-class-i-recall-certain-impella-heart-pump-controllers": {
-      "date": "2026-10-29T20:39:51+00:00",
-      "submitted_at": "2026-10-30T00:04:11.935568+00:00"
-    },
     "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/first-patients-treated-triumph-trial-focused-new-ttvr-tech": {
       "date": "2026-10-30T19:17:12+00:00",
       "submitted_at": "2026-10-30T22:11:50.092997+00:00"
@@ -201,10 +193,6 @@
     "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/medtronic-acquiring-contego-medical-380m-expand-its-vascular-portfolio": {
       "date": "2026-11-16T15:52:32+00:00",
       "submitted_at": "2026-11-16T19:52:14.265027+00:00"
-    },
-    "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/mirvat-alasnag-honored-woman-cardiologist-year-award": {
-      "date": "2026-10-30T19:13:43+00:00",
-      "submitted_at": "2026-10-30T22:11:50.092997+00:00"
     },
     "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/newest-ivl-catheter-linked-improvements-efficiency-deliverability": {
       "date": "2026-11-25T21:03:27+00:00",
@@ -334,6 +322,10 @@
       "date": "2026-11-25T17:57:40+00:00",
       "submitted_at": "2026-11-26T01:31:24.647587+00:00"
     },
+    "https://cardiovascularbusiness.com/topics/healthcare-management/healthcare-economics/top-10-paying-us-employers-cardiology": {
+      "date": "2026-12-09T15:44:13+00:00",
+      "submitted_at": "2026-12-10T05:50:45.195082+00:00"
+    },
     "https://cardiovascularbusiness.com/topics/healthcare-management/healthcare-policy/american-college-cardiology-still-concerned-2027-medicare-physician-fee-schedule": {
       "date": "2026-11-19T22:05:34+00:00",
       "submitted_at": "2026-11-20T00:22:35.739475+00:00"
@@ -378,6 +370,10 @@
       "date": "2026-11-11T21:34:40+00:00",
       "submitted_at": "2026-11-11T22:44:08.655291+00:00"
     },
+    "https://cardiovascularbusiness.com/topics/healthcare-management/legal-news/war-between-cardiac-imaging-rivals-continues-cleerly-countersues-heartflow": {
+      "date": "2026-12-09T17:50:23+00:00",
+      "submitted_at": "2026-12-10T05:50:45.195082+00:00"
+    },
     "https://cardiovascularbusiness.com/topics/management/policy-regulations/cardiology-recalls/combination-blood-pressure-drug-recalled-after-failed-quality-test": {
       "date": "2026-11-03T16:42:52+00:00",
       "submitted_at": "2026-11-03T21:53:36.615703+00:00"
@@ -405,6 +401,10 @@
     "https://cardiovascularbusiness.com/topics/patient-care/care-delivery/new-heart-patients-referred-cardiologist-telemedicine-good-person-visits": {
       "date": "2026-11-05T16:50:18+00:00",
       "submitted_at": "2026-11-05T23:14:12.696283+00:00"
+    },
+    "https://cardiovascularbusiness.com/topics/preventive-cardiology/ckm-initiative-targets-earlier-detection-and-treatment-cvd": {
+      "date": "2026-12-09T15:00:00+00:00",
+      "submitted_at": "2026-12-10T05:50:45.195082+00:00"
     },
     "https://cardiovascularbusiness.com/topics/professional-associations/cardiology-associations/american-heart-association-aha/aha-scientific-sessions-2026-key-trends-ai-negative-trial-results": {
       "date": "2026-11-09T18:30:54+00:00",
