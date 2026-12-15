@@ -102,10 +102,6 @@
       "date": "2026-11-18T07:50:33+00:00",
       "submitted_at": "2026-11-18T10:28:53.537360+00:00"
     },
-    "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/lumexa-imaging-expands-illinois-new-joint-venture": {
-      "date": "2026-11-13T08:02:24+00:00",
-      "submitted_at": "2026-11-13T15:23:16.613220+00:00"
-    },
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/lumexa-imaging-opening-3-new-outpatient-imaging-centers": {
       "date": "2026-11-20T07:20:51+00:00",
       "submitted_at": "2026-11-20T07:36:57.522463+00:00"
@@ -206,13 +202,13 @@
       "date": "2026-11-17T08:01:02+00:00",
       "submitted_at": "2026-11-17T11:27:30.584306+00:00"
     },
+    "https://radiologybusiness.com/topics/healthcare-management/healthcare-staffing/new-data-highlight-often-overlooked-technologist-needs-radiology-workforce-planning": {
+      "date": "2026-12-14T19:15:23+00:00",
+      "submitted_at": "2026-12-15T11:08:46.275218+00:00"
+    },
     "https://radiologybusiness.com/topics/healthcare-management/leadership/carolyn-meltzer-md-named-rsna-president": {
       "date": "2026-12-03T12:26:04+00:00",
       "submitted_at": "2026-12-03T21:11:10.481287+00:00"
-    },
-    "https://radiologybusiness.com/topics/healthcare-management/leadership/imaging-groups-seek-standardize-pet-and-spect-scan-protocols": {
-      "date": "2026-11-12T22:17:24+00:00",
-      "submitted_at": "2026-11-13T07:01:46.129615+00:00"
     },
     "https://radiologybusiness.com/topics/healthcare-management/leadership/rad-partners-everlight-radiology-ceos-discuss-global-expansion-rsna-2026": {
       "date": "2026-12-14T08:57:34+00:00",
@@ -221,10 +217,6 @@
     "https://radiologybusiness.com/topics/healthcare-management/leadership/radiologist-named-next-ceo-mayo-clinic": {
       "date": "2026-11-16T07:50:19+00:00",
       "submitted_at": "2026-11-16T09:40:22.114362+00:00"
-    },
-    "https://radiologybusiness.com/topics/healthcare-management/leadership/radiology-business-management-association-launching-new-imaging-executive-credential": {
-      "date": "2026-11-13T07:55:22+00:00",
-      "submitted_at": "2026-11-13T15:23:16.613220+00:00"
     },
     "https://radiologybusiness.com/topics/healthcare-management/leadership/radiology-practice-warns-ai-job-interview-scam": {
       "date": "2026-12-14T08:30:36+00:00",
@@ -282,10 +274,6 @@
       "date": "2026-12-07T02:21:13+00:00",
       "submitted_at": "2026-12-07T04:38:07.590252+00:00"
     },
-    "https://radiologybusiness.com/topics/management/education-training/university-seeks-approval-nations-first-phd-radiologic-sciences": {
-      "date": "2026-11-12T20:00:41+00:00",
-      "submitted_at": "2026-11-13T07:01:46.129615+00:00"
-    },
     "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/american-college-radiology-issues-substantive-lung-rads-update": {
       "date": "2026-12-01T12:36:30+00:00",
       "submitted_at": "2026-12-02T00:13:12.947369+00:00"
@@ -305,6 +293,10 @@
     "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/study-identifies-ct-changes-preceding-smoking-related-interstitial-lung-disease": {
       "date": "2026-12-10T02:22:38+00:00",
       "submitted_at": "2026-12-10T21:56:32.866303+00:00"
+    },
+    "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/study-questions-use-ct-turnaround-times-evaluate-radiologist-performance": {
+      "date": "2026-12-15T01:35:05+00:00",
+      "submitted_at": "2026-12-15T11:08:46.275218+00:00"
     },
     "https://radiologybusiness.com/topics/medical-imaging/diagnostic-screening/medicare-beneficiaries-less-likely-undergo-follow-imaging-after-cancer-screenings": {
       "date": "2026-11-17T01:36:47+00:00",
@@ -381,6 +373,10 @@
     "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/pregnancy-brain-can-persist-2-years-postpartum-imaging-data-show": {
       "date": "2026-12-07T02:34:28+00:00",
       "submitted_at": "2026-12-07T04:38:07.590252+00:00"
+    },
+    "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/preoperative-mri-helps-identify-breast-cancer-patients-who-can-safely-skip-radiation": {
+      "date": "2026-12-14T19:19:59+00:00",
+      "submitted_at": "2026-12-15T11:08:46.275218+00:00"
     },
     "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/radiologist-launches-ai-company-focused-measuring-bac-using-routine-mammograms": {
       "date": "2026-11-30T04:18:15+00:00",
