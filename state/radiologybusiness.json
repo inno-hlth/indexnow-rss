@@ -26,6 +26,10 @@
       "date": "2026-12-08T23:34:11+00:00",
       "submitted_at": "2026-12-09T15:18:08.796584+00:00"
     },
+    "https://radiologybusiness.com/topics/artificial-intelligence/ai-chatbot-may-help-technologist-onboarding-study-finds": {
+      "date": "2026-12-17T03:26:28+00:00",
+      "submitted_at": "2026-12-17T16:15:33.263284+00:00"
+    },
     "https://radiologybusiness.com/topics/artificial-intelligence/ai-model-predicts-disease-risk-using-only-patients-body-shape": {
       "date": "2026-11-30T06:03:57+00:00",
       "submitted_at": "2026-11-30T14:54:28.985635+00:00"
@@ -122,10 +126,6 @@
       "date": "2026-11-19T08:42:28+00:00",
       "submitted_at": "2026-11-19T17:56:57.246822+00:00"
     },
-    "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/testdynamics-raises-9m-expand-vendor-neutral-imaging-ai-platform": {
-      "date": "2026-11-17T01:30:46+00:00",
-      "submitted_at": "2026-11-17T11:27:30.584306+00:00"
-    },
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/top-10-employers-radiologist-pay": {
       "date": "2026-12-09T11:33:49+00:00",
       "submitted_at": "2026-12-09T15:18:08.796584+00:00"
@@ -150,10 +150,6 @@
       "date": "2026-11-23T12:12:34+00:00",
       "submitted_at": "2026-11-23T19:29:34.032435+00:00"
     },
-    "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/cms-scales-back-proposed-medicare-payment-cut-same-day-em-services": {
-      "date": "2026-11-17T01:32:59+00:00",
-      "submitted_at": "2026-11-17T11:27:30.584306+00:00"
-    },
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/fda-clears-ge-healthcares-imaging-ai-feeding-tube-detection-software": {
       "date": "2026-11-19T01:43:35+00:00",
       "submitted_at": "2026-11-19T08:46:58.464046+00:00"
@@ -165,10 +161,6 @@
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/fda-issues-recall-interventional-fluoro-systems-due-radiation-safety-risk": {
       "date": "2026-12-11T01:21:24+00:00",
       "submitted_at": "2026-12-11T11:25:03.633376+00:00"
-    },
-    "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/federal-rule-will-worsen-workforce-shortages-radiology-groups-warn": {
-      "date": "2026-11-17T08:08:09+00:00",
-      "submitted_at": "2026-11-17T11:27:30.584306+00:00"
     },
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/house-passes-healthcare-bill-radiologist-medicare-pay-fix": {
       "date": "2026-12-16T11:22:45+00:00",
@@ -209,10 +201,6 @@
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-staffing/5-states-largest-decrease-diagnostic-radiologists-certified-work-there": {
       "date": "2026-11-23T12:06:25+00:00",
       "submitted_at": "2026-11-23T19:29:34.032435+00:00"
-    },
-    "https://radiologybusiness.com/topics/healthcare-management/healthcare-staffing/hospitals-promise-shorter-imaging-wait-times-amid-staffing-challenges-local-radiology-practice": {
-      "date": "2026-11-17T08:01:02+00:00",
-      "submitted_at": "2026-11-17T11:27:30.584306+00:00"
     },
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-staffing/new-data-highlight-often-overlooked-technologist-needs-radiology-workforce-planning": {
       "date": "2026-12-14T19:15:23+00:00",
@@ -262,6 +250,10 @@
       "date": "2026-11-18T08:12:47+00:00",
       "submitted_at": "2026-11-18T10:28:53.537360+00:00"
     },
+    "https://radiologybusiness.com/topics/healthcare-management/legal-news/radiology-providers-must-pay-more-2m-over-alleged-eye-care-kickback-scheme": {
+      "date": "2026-12-17T12:51:23+00:00",
+      "submitted_at": "2026-12-17T16:15:33.263284+00:00"
+    },
     "https://radiologybusiness.com/topics/healthcare-management/mergers-and-acquisitions/merit-medical-acquire-interventional-radiology-product-line-boston-scientific-750m": {
       "date": "2026-12-09T11:42:55+00:00",
       "submitted_at": "2026-12-09T15:18:08.796584+00:00"
@@ -290,6 +282,10 @@
       "date": "2026-11-24T01:27:21+00:00",
       "submitted_at": "2026-11-24T15:06:02.262102+00:00"
     },
+    "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/experts-challenge-recent-commentary-cac-risk-reclassification": {
+      "date": "2026-12-17T03:46:19+00:00",
+      "submitted_at": "2026-12-17T16:15:33.263284+00:00"
+    },
     "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/nearly-25-eligible-americans-now-screened-lung-cancer": {
       "date": "2026-11-20T07:29:11+00:00",
       "submitted_at": "2026-11-20T07:36:57.522463+00:00"
@@ -301,10 +297,6 @@
     "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/study-questions-use-ct-turnaround-times-evaluate-radiologist-performance": {
       "date": "2026-12-15T01:35:05+00:00",
       "submitted_at": "2026-12-15T11:08:46.275218+00:00"
-    },
-    "https://radiologybusiness.com/topics/medical-imaging/diagnostic-screening/medicare-beneficiaries-less-likely-undergo-follow-imaging-after-cancer-screenings": {
-      "date": "2026-11-17T01:36:47+00:00",
-      "submitted_at": "2026-11-17T11:27:30.584306+00:00"
     },
     "https://radiologybusiness.com/topics/medical-imaging/imaging-contrast/cost-operational-barriers-may-be-slowing-adoption-low-dose-mri-contrast-agents": {
       "date": "2026-12-03T01:17:49+00:00",
@@ -365,6 +357,14 @@
     "https://radiologybusiness.com/topics/medical-imaging/nuclear-medicine/shine-secures-over-300m-financing-isotope-facility-fusion-development": {
       "date": "2026-12-15T20:09:05+00:00",
       "submitted_at": "2026-12-16T15:57:23.058575+00:00"
+    },
+    "https://radiologybusiness.com/topics/medical-imaging/nuclear-medicine/telix-pharmaceuticals-again-seeks-approval-kidney-cancer-pet-imaging-agent": {
+      "date": "2026-12-17T12:38:07+00:00",
+      "submitted_at": "2026-12-17T16:15:33.263284+00:00"
+    },
+    "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/acr-warns-against-using-thermography-screen-breast-cancer": {
+      "date": "2026-12-16T19:06:26+00:00",
+      "submitted_at": "2026-12-17T16:15:33.263284+00:00"
     },
     "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/breast-cancer-screening-increased-after-uspstf-lowered-recommended-starting-age": {
       "date": "2026-12-15T18:25:43+00:00",
