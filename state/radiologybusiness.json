@@ -54,10 +54,6 @@
       "date": "2026-12-09T11:02:10+00:00",
       "submitted_at": "2026-12-09T15:18:08.796584+00:00"
     },
-    "https://radiologybusiness.com/topics/artificial-intelligence/ultrasound-ai-predicts-preterm-birth-risk-using-routine-prenatal-scans": {
-      "date": "2026-11-18T01:40:20+00:00",
-      "submitted_at": "2026-11-18T10:28:53.537360+00:00"
-    },
     "https://radiologybusiness.com/topics/artificial-intelligence/worlds-largest-breast-imaging-ai-trial-launches-13m-government-support": {
       "date": "2026-11-24T08:50:59+00:00",
       "submitted_at": "2026-11-24T15:06:02.262102+00:00"
@@ -69,10 +65,6 @@
     "https://radiologybusiness.com/topics/cardiac-imaging/computed-tomography-ct/circle-ai-plaque-analysis-expands-role-ccta-cardiovascular-risk-assessment": {
       "date": "2026-12-16T17:36:23+00:00",
       "submitted_at": "2026-12-17T03:03:22.992123+00:00"
-    },
-    "https://radiologybusiness.com/topics/clinical/clinical-research/university-chicago-receives-3m-nih-grant-develop-pediatric-imaging-database": {
-      "date": "2026-11-18T01:36:14+00:00",
-      "submitted_at": "2026-11-18T10:28:53.537360+00:00"
     },
     "https://radiologybusiness.com/topics/clinical/radiation-oncology/partnership-will-expand-access-lutetium-177-radiopharmaceutical-developers": {
       "date": "2026-11-20T01:02:53+00:00",
@@ -90,6 +82,10 @@
       "date": "2026-12-16T11:32:42+00:00",
       "submitted_at": "2026-12-16T15:57:23.058575+00:00"
     },
+    "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/115-physician-teleradiology-firm-opts-employee-ownership-instead-private-equity": {
+      "date": "2026-12-18T12:44:02+00:00",
+      "submitted_at": "2026-12-18T16:26:00.501722+00:00"
+    },
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/ai-enabled-radiology-practice-raises-100m-growth-capital": {
       "date": "2026-11-19T08:56:56+00:00",
       "submitted_at": "2026-11-19T17:56:57.246822+00:00"
@@ -105,10 +101,6 @@
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/dakota-radiology-opens-expanded-imaging-center-hospital-partner": {
       "date": "2026-11-24T08:33:31+00:00",
       "submitted_at": "2026-11-24T15:06:02.262102+00:00"
-    },
-    "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/humana-launching-program-cut-medical-imaging-red-tape": {
-      "date": "2026-11-18T07:50:33+00:00",
-      "submitted_at": "2026-11-18T10:28:53.537360+00:00"
     },
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/lumexa-imaging-opening-3-new-outpatient-imaging-centers": {
       "date": "2026-11-20T07:20:51+00:00",
@@ -158,6 +150,10 @@
       "date": "2026-12-11T01:21:24+00:00",
       "submitted_at": "2026-12-11T11:25:03.633376+00:00"
     },
+    "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/hhs-orders-kentucky-radiology-practice-pay-fine-make-corrections-following-cyberattack": {
+      "date": "2026-12-18T12:36:41+00:00",
+      "submitted_at": "2026-12-18T16:26:00.501722+00:00"
+    },
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/house-passes-healthcare-bill-radiologist-medicare-pay-fix": {
       "date": "2026-12-16T11:22:45+00:00",
       "submitted_at": "2026-12-16T15:57:23.058575+00:00"
@@ -165,6 +161,10 @@
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/medicaid-cuts-could-create-growing-uncompensated-care-challenge-radiology-practices": {
       "date": "2026-12-09T21:39:11+00:00",
       "submitted_at": "2026-12-10T21:56:32.866303+00:00"
+    },
+    "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/new-york-bill-would-eliminate-cost-sharing-image-guided-breast-biopsies": {
+      "date": "2026-12-17T19:36:36+00:00",
+      "submitted_at": "2026-12-18T16:26:00.501722+00:00"
     },
     "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/radiology-reimbursement-no-surprises-act-and-workforce-challenges-remain-key-policy-issues": {
       "date": "2026-12-15T22:04:34+00:00",
@@ -234,18 +234,6 @@
       "date": "2026-12-09T11:17:42+00:00",
       "submitted_at": "2026-12-09T15:18:08.796584+00:00"
     },
-    "https://radiologybusiness.com/topics/healthcare-management/legal-news/hologic-and-siemens-healthineers-trade-patent-infringement-lawsuits": {
-      "date": "2026-11-18T07:59:08+00:00",
-      "submitted_at": "2026-11-18T10:28:53.537360+00:00"
-    },
-    "https://radiologybusiness.com/topics/healthcare-management/legal-news/lawsuit-challenges-evicores-decision-restrict-low-dose-radiation-treatments": {
-      "date": "2026-11-18T01:43:28+00:00",
-      "submitted_at": "2026-11-18T10:28:53.537360+00:00"
-    },
-    "https://radiologybusiness.com/topics/healthcare-management/legal-news/radiologist-killed-apparent-road-rage-incident": {
-      "date": "2026-11-18T08:12:47+00:00",
-      "submitted_at": "2026-11-18T10:28:53.537360+00:00"
-    },
     "https://radiologybusiness.com/topics/healthcare-management/legal-news/radiology-providers-must-pay-more-2m-over-alleged-eye-care-kickback-scheme": {
       "date": "2026-12-17T12:51:23+00:00",
       "submitted_at": "2026-12-17T16:15:33.263284+00:00"
@@ -314,6 +302,10 @@
       "date": "2026-12-01T12:33:28+00:00",
       "submitted_at": "2026-12-02T00:13:12.947369+00:00"
     },
+    "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/interventional-radiology-chain-elmnt-ir-expands-new-market": {
+      "date": "2026-12-18T12:31:03+00:00",
+      "submitted_at": "2026-12-18T16:26:00.501722+00:00"
+    },
     "https://radiologybusiness.com/topics/medical-imaging/magnetic-resonance-imaging-mri/fujifilm-debut-new-zero-helium-mri-system": {
       "date": "2026-11-22T23:17:46+00:00",
       "submitted_at": "2026-11-23T19:29:34.032435+00:00"
@@ -342,6 +334,10 @@
       "date": "2026-11-30T05:01:00+00:00",
       "submitted_at": "2026-11-30T14:54:28.985635+00:00"
     },
+    "https://radiologybusiness.com/topics/medical-imaging/neuroimaging/updated-stroke-guideline-highlights-mris-role-assessing-alzheimers-treatment-related-bleeds": {
+      "date": "2026-12-18T00:27:40+00:00",
+      "submitted_at": "2026-12-18T16:26:00.501722+00:00"
+    },
     "https://radiologybusiness.com/topics/medical-imaging/nuclear-medicine/pet-ct/new-pet-tracer-cocktail-could-help-find-root-cause-hospital-acquired-infections": {
       "date": "2026-11-25T01:47:11+00:00",
       "submitted_at": "2026-11-25T06:54:49.957904+00:00"
@@ -369,6 +365,10 @@
     "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/glp-1-weight-loss-linked-increased-breast-density": {
       "date": "2026-11-25T01:51:02+00:00",
       "submitted_at": "2026-11-25T06:54:49.957904+00:00"
+    },
+    "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/personalized-risk-model-could-reduce-mammography-frequency-most-women-under-50": {
+      "date": "2026-12-18T00:06:40+00:00",
+      "submitted_at": "2026-12-18T16:26:00.501722+00:00"
     },
     "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/pregnancy-brain-can-persist-2-years-postpartum-imaging-data-show": {
       "date": "2026-12-07T02:34:28+00:00",
