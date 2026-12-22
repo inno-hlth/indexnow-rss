@@ -82,10 +82,6 @@
       "date": "2026-11-18T19:44:38+00:00",
       "submitted_at": "2026-11-19T01:02:18.958247+00:00"
     },
-    "https://cardiovascularbusiness.com/topics/clinical/cardiac-surgery/heart-surgery-outperforms-tavr-new-5-year-study-young-low-risk-patients": {
-      "date": "2026-11-12T17:08:50+00:00",
-      "submitted_at": "2026-11-13T00:21:09.101748+00:00"
-    },
     "https://cardiovascularbusiness.com/topics/clinical/heart-failure/bivacor-total-artificial-heart-enter-us-pivotal-trial-2027": {
       "date": "2026-12-14T17:48:18+00:00",
       "submitted_at": "2026-12-15T11:08:42.854038+00:00"
@@ -130,6 +126,10 @@
       "date": "2026-11-19T20:43:26+00:00",
       "submitted_at": "2026-11-20T00:22:35.739475+00:00"
     },
+    "https://cardiovascularbusiness.com/topics/clinical/heart-health/sauna-bathing-impacts-lipid-metabolism-similar-exercise": {
+      "date": "2026-12-22T15:00:00+00:00",
+      "submitted_at": "2026-12-22T21:56:27.261280+00:00"
+    },
     "https://cardiovascularbusiness.com/topics/clinical/heart-rhythm/fda-approves-abbotts-next-generation-laa-occluder-reducing-stroke-risk-afib-patients": {
       "date": "2026-12-01T17:36:50+00:00",
       "submitted_at": "2026-12-02T00:13:11.137498+00:00"
@@ -153,6 +153,10 @@
     "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/boston-scientific-updates-instructions-ivus-catheters-minimize-risk": {
       "date": "2026-11-25T18:42:18+00:00",
       "submitted_at": "2026-11-26T01:31:24.647587+00:00"
+    },
+    "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/fda-announces-second-high-risk-issue-2-days-philips-imaging-systems": {
+      "date": "2026-12-22T20:59:37+00:00",
+      "submitted_at": "2026-12-22T21:56:27.261280+00:00"
     },
     "https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/fda-approves-boston-scientifics-coronary-ivl-catheter": {
       "date": "2026-12-03T16:14:42+00:00",
@@ -225,10 +229,6 @@
     "https://cardiovascularbusiness.com/topics/clinical/stroke/fda-approves-first-class-drug-secondary-stroke-prevention": {
       "date": "2026-11-13T18:30:00+00:00",
       "submitted_at": "2026-11-13T21:28:53.844422+00:00"
-    },
-    "https://cardiovascularbusiness.com/topics/clinical/stroke/fda-approves-stroke-prevention-devices-used-during-transcarotid-artery-revascularization": {
-      "date": "2026-11-11T20:26:33+00:00",
-      "submitted_at": "2026-11-11T22:44:08.655291+00:00"
     },
     "https://cardiovascularbusiness.com/topics/clinical/structural-heart-disease/delayed-aortic-stenosis-diagnosis-and-treatment-remain-challenging-despite-valve-advances": {
       "date": "2026-11-23T18:08:46+00:00",
@@ -370,10 +370,6 @@
       "date": "2026-12-17T21:46:01+00:00",
       "submitted_at": "2026-12-17T23:53:56.380031+00:00"
     },
-    "https://cardiovascularbusiness.com/topics/healthcare-management/legal-news/missing-cardiologist-found-dead-near-cow-pasture": {
-      "date": "2026-11-11T21:34:40+00:00",
-      "submitted_at": "2026-11-11T22:44:08.655291+00:00"
-    },
     "https://cardiovascularbusiness.com/topics/healthcare-management/legal-news/war-between-cardiac-imaging-rivals-continues-cleerly-countersues-heartflow": {
       "date": "2026-12-09T17:50:23+00:00",
       "submitted_at": "2026-12-10T05:50:45.195082+00:00"
@@ -385,6 +381,10 @@
     "https://cardiovascularbusiness.com/topics/management/policy-regulations/cardiology-recalls/fda-announces-another-class-i-recall-troubled-heart-devices": {
       "date": "2026-12-07T21:59:13+00:00",
       "submitted_at": "2026-12-08T05:17:59.043325+00:00"
+    },
+    "https://cardiovascularbusiness.com/topics/management/policy-regulations/cardiology-recalls/fda-details-new-recall-troubled-heart-pumps-second-official-warning-just-15-days": {
+      "date": "2026-12-22T19:09:08+00:00",
+      "submitted_at": "2026-12-22T21:56:27.261280+00:00"
     },
     "https://cardiovascularbusiness.com/topics/management/policy-regulations/cardiology-recalls/fda-shares-vascular-guidewire-warning-due-safety-risk": {
       "date": "2026-11-20T21:11:45+00:00",
