@@ -34,10 +34,6 @@
       "date": "2026-12-13T17:26:02+00:00",
       "submitted_at": "2026-12-14T13:47:16.857635+00:00"
     },
-    "https://healthexec.com/topics/artificial-intelligence/mayo-clinic-releases-new-ai-powered-clinical-decision-support-tool-individualize-patient-care": {
-      "date": "2026-11-05T23:41:12+00:00",
-      "submitted_at": "2026-11-06T18:12:13.453773+00:00"
-    },
     "https://healthexec.com/topics/artificial-intelligence/openevidence-invites-all-health-systems-adopt-its-ai-free-ehr-integration": {
       "date": "2026-12-09T00:21:42+00:00",
       "submitted_at": "2026-12-09T15:18:08.260010+00:00"
@@ -57,6 +53,10 @@
     "https://healthexec.com/topics/artificial-intelligence/when-will-ai-become-reliable-force-good-medical-science-not-researchers-routinely-reveal-when-and": {
       "date": "2026-12-16T04:13:53+00:00",
       "submitted_at": "2026-12-16T05:01:16.945143+00:00"
+    },
+    "https://healthexec.com/topics/clinical/COVID-19/mers-coronavirus-cases-china": {
+      "date": "2026-12-23T02:12:34+00:00",
+      "submitted_at": "2026-12-23T08:30:54.604285+00:00"
     },
     "https://healthexec.com/topics/clinical/COVID-19/what-know-about-rapidly-emerging-covid-variant": {
       "date": "2026-12-11T00:12:10+00:00",
@@ -150,10 +150,6 @@
       "date": "2026-11-24T01:50:40+00:00",
       "submitted_at": "2026-11-24T04:23:31.024320+00:00"
     },
-    "https://healthexec.com/topics/healthcare-management/healthcare-policy/cms-declines-recertify-credentials-two-no-surprises-act-arbitrators-citing-performance-standards": {
-      "date": "2026-11-09T00:42:56+00:00",
-      "submitted_at": "2026-11-09T16:43:46.932512+00:00"
-    },
     "https://healthexec.com/topics/healthcare-management/healthcare-policy/cms-delays-enforcement-medicaid-work-requirements-following-pressure-states": {
       "date": "2026-11-16T23:27:55+00:00",
       "submitted_at": "2026-11-17T19:58:12.846713+00:00"
@@ -218,6 +214,10 @@
       "date": "2026-11-23T00:49:15+00:00",
       "submitted_at": "2026-11-23T19:29:32.363324+00:00"
     },
+    "https://healthexec.com/topics/healthcare-management/healthcare-policy/unitedhealthcare-hit-2m-penalty-over-medicare-advantage-overcharges": {
+      "date": "2026-12-23T04:14:58+00:00",
+      "submitted_at": "2026-12-23T08:30:54.604285+00:00"
+    },
     "https://healthexec.com/topics/healthcare-management/healthcare-policy/university-health-plan-sues-cms-citing-43m-expected-losses-over-medicare-advantage-star-ratings-drop": {
       "date": "2026-11-10T00:42:13+00:00",
       "submitted_at": "2026-11-10T15:47:33.084248+00:00"
@@ -277,6 +277,10 @@
     "https://healthexec.com/topics/healthcare-management/legal-news/health-gorilla-dropped-lawsuit-over-patient-record-sales": {
       "date": "2026-12-15T18:34:28+00:00",
       "submitted_at": "2026-12-16T05:01:16.945143+00:00"
+    },
+    "https://healthexec.com/topics/healthcare-management/legal-news/judge-who-sentenced-luigi-mangione-35-years-prison-asks-he-serve-time-close-home": {
+      "date": "2026-12-23T04:06:40+00:00",
+      "submitted_at": "2026-12-23T08:30:54.604285+00:00"
     },
     "https://healthexec.com/topics/healthcare-management/legal-news/lab-owner-sentenced-eight-years-96-million-healthcare-fraud-conspiracy": {
       "date": "2026-12-16T20:53:44+00:00",
